@@ -1,0 +1,18 @@
+    EJECUTAR TKINTER
+python interfaz.py
+
+    VER BASE DE DATOS
+python
+
+import sqlite3
+
+conn = sqlite3.connect("centralnuclear.db")
+cur = conn.cursor()
+
+cur.execute("SELECT * FROM alertas")
+print(cur.fetchall())
+
+cur.execute("SELECT * FROM lecturas LIMIT 10")
+print(cur.fetchall())
+
+conn.close()
