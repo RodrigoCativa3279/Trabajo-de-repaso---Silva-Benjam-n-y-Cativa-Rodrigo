@@ -1,7 +1,8 @@
-    EJECUTAR TKINTER
+EN UNA CONSOLA BASH
+1. EJECUTAR TKINTER
 python interfaz.py
 
-    VER BASE DE DATOS
+2.VER BASE DE DATOS
 python
 
 import sqlite3
@@ -14,5 +15,6 @@ print(cur.fetchall())
 
 cur.execute("SELECT * FROM lecturas LIMIT 10")
 print(cur.fetchall())
+
 
 conn.close()
